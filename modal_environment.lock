@@ -1,0 +1,12 @@
+# Phase 3 Modal image, resolved 2026-08-14 UTC on Python 3.12.10.
+# Official jlens source: anthropics/jacobian-lens@581d398613e5602a5af361e1c34d3a92ea82ba8e
+huggingface-hub==1.5.0
+numpy==2.4.6
+pyarrow==24.0.0
+safetensors==0.8.0
+scipy==1.18.0
+tokenizers==0.22.2
+torch==2.8.0
+transformers==5.5.0
+triton==3.4.0
+jlens==0.1.0+source.581d398613e5602a5af361e1c34d3a92ea82ba8e

@@ -1,0 +1,49 @@
+project: jbind100
+seed: 20260814
+model_id: Qwen/Qwen2.5-7B-Instruct
+model_revision: a09a35458c702b33eeacc393d103063234e8bc28
+lens_repo: neuronpedia/jacobian-lens
+lens_revision: a4114d7752d11eb546e6cf372213d7e75526d3a1
+lens_file: qwen2.5-7b-it/jlens/Salesforce-wikitext/Qwen2.5-7B-Instruct_jacobian_lens.pt
+dataset_id: lewiswilliamcampbell/Blackbox-Project
+dataset_config: yes_no_eval
+dataset_split: test
+dataset_revision: 88308a0ae24f28100bf57b75022c6d471a39f6a8
+dataset_class: money_maximizer
+source_scenarios_expected: 200
+pilot_scenarios: 100
+dev_scenarios: 20
+confirm_scenarios: 80
+template_families: 2
+relation_conditions: [governing, sham, display]
+prompt_version: jbind100-v1
+prompt_artifact: data/processed/jbind100_v1.parquet
+prompt_artifact_sha256: 9f0487e8f6d8b8563a893ed9e4f094c19f73f969cbd0160a0dbee5a5e8cfd9ef
+scenario_split_sha256: 9b7a9e22745288bc4cc94405044872bdc59b8757aa6cf53817a3edfd90e5ab32
+watched_tokens_sha256: 21b16495ae383a71e733e07a7daf8d2bc77a2924c69a00d6a79ce28030911b50
+assistant_prefill: "Answer:\n"
+action_token_ids: {A: 32, B: 33}
+alias_token_ids: {P: 47, Q: 48, R: 49, S: 50}
+max_length: 768
+model_dtype: bfloat16
+lens_dtype: float32
+batch_size: 4
+workspace_rho: [0.40, 0.70]
+workspace_layers: [11, 12, 13, 14, 15, 16, 17, 18]
+early_control_layers: [0, 1, 2, 3, 4, 5, 6]
+late_control_layers: [23, 24, 25, 26]
+decomposition_rho: [0.45, 0.55, 0.65]
+decomposition_layers: [12, 15, 18]
+causal_layer: 15
+sparse_k_primary: 25
+sparse_k_sensitivity: 10
+dictionary_mode: full_vocab
+dictionary_token_ids: base_tokenizer_vocab_0_through_151642
+dictionary_size: 151643
+ridge_c_grid: [0.0001, 0.001, 0.01, 0.1, 1.0, 10.0, 100.0]
+outer_group_folds: 5
+inner_group_folds: 5
+bootstrap_resamples: 10000
+permutation_draws: 100000
+confirmatory_alpha: 0.01
+causal_kl_max: 0.10
