@@ -7,7 +7,7 @@ authors:
 version: 0.1.0
 date-released: 2026-08-18
 repository-code: "https://github.com/Alfaxad/j-space"
-license: MIT
+license-url: "https://github.com/Alfaxad/j-space/blob/main/LICENSE"
 keywords:
   - mechanistic interpretability
   - AI safety

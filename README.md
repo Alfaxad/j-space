@@ -101,4 +101,4 @@ Codex assisted with literature verification, deterministic harness implementatio
 
 ## License and upstream assets
 
-Original repository code and documentation are released under the MIT License. Upstream model, lens, dataset, and inspected repositories remain under their own licenses and are not redistributed here. See [`docs/DATA_AND_LICENSES.md`](docs/DATA_AND_LICENSES.md).
+Original repository code and documentation are released under the [MIT + No Claude (MITNC-1.0)](LICENSE). Upstream model, lens, dataset, and inspected repositories remain under their own licenses and are not redistributed here. See [`docs/DATA_AND_LICENSES.md`](docs/DATA_AND_LICENSES.md).
